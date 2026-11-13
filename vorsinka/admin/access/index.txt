@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:"/vorsinka/_next/static/chunks/3zmpfirez-1s4.js"
+3:"/vorsinka/_next/static/chunks/19q5jg1a0fnq0.js"
+4:I[22530,["$2","$3"],"themeScript"]
+5:I[56544,["$2","$3"],"DemoRuntime"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+8:I[22016,["$2","$3"],""]
+a:"ClientSegmentRoot"
+b:I[92825,["$2","$3"],"$a"]
+c:"/vorsinka/_next/static/chunks/1yotuckmcdn63.js"
+d:I[48204,["$2","$3","$c"],"default"]
+12:I[97367,["$2","$3"],"OutletBoundary"]
+13:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$2","$3"],"$15"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1b:I[68027,["$2","$3"],"default",1]
+:HL["/vorsinka/_next/static/chunks/2h8xiepq0l5am.css","style"]
+10:X
+11:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"stack","style":{"maxWidth":560},"children":[["$","h1",null,{"style":{"fontSize":26},"children":"Доступ"}],["$","section",null,{"className":"card stack","children":[["$","p",null,{"children":"В демо кабинет открыт всем, чтобы его можно было посмотреть."}],["$","p",null,{"className":"small muted","children":"В настоящей версии вход по паролю (хеш scrypt, сеанс в базе, cookie httpOnly + SameSite=Strict). Здесь же меняется пароль, и после смены закрываются все прежние сеансы. Есть лимит попыток входа."}]]}]]}],null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":false,"v":null}}]]
+f:[["children",{"s":"access","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
+9:[["children",{"s":"admin","h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/vorsinka/_next/static/chunks/1yotuckmcdn63.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$d","slots":{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{},"promises":["$@e"]}}]]}],"p":false,"v":null},"c":"$Qf"}]]
+0:{"P":null,"c":["","admin","access",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/vorsinka/_next/static/chunks/2h8xiepq0l5am.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/vorsinka/_next/static/chunks/3zmpfirez-1s4.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/vorsinka/_next/static/chunks/19q5jg1a0fnq0.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$4"}}]}],["$","body",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"container","style":{"minHeight":"70dvh","display":"grid","placeItems":"center","padding":24},"children":["$","div",null,{"className":"card stack","style":{"maxWidth":440,"textAlign":"center","alignItems":"center"},"children":[["$","h1",null,{"style":{"fontSize":26},"children":"Страница не найдена"}],["$","$L8",null,{"href":"/","className":"btn btn-primary","children":"На главную"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[["$","link","0",{"rel":"stylesheet","href":"/vorsinka/_next/static/chunks/2h8xiepq0l5am.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"3AngNs38mOIiKkAI_MWHq"}
+10:C
+e:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#f6f3ee","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#111513","media":"(prefers-color-scheme: dark)"}]]
+1c:I[27201,["$2","$3"],"IconMark"]
+14:null
+1a:[["$","title","0",{"children":"Ворсинка — демо выездной химчистки мягкой мебели"}],["$","meta","1",{"name":"description","content":"Демо-шаблон: выбор мебели на 3D-персонажах, расчёт стоимости, заявка с фото, статус по ссылке и кабинет владельца."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/vorsinka/icon.svg?icon.219th7w33n1ek.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1c","4",{}]]

@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/vorsinka/_next/static/chunks/3zmpfirez-1s4.js"
+3:"/vorsinka/_next/static/chunks/19q5jg1a0fnq0.js"
+4:I[22530,["$2","$3"],"themeScript"]
+5:I[56544,["$2","$3"],"DemoRuntime"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+8:I[22016,["$2","$3"],""]
+a:"ClientSegmentRoot"
+b:I[92825,["$2","$3"],"$a"]
+c:"/vorsinka/_next/static/chunks/1yotuckmcdn63.js"
+d:I[48204,["$2","$3","$c"],"default"]
+12:I[47257,["$2","$3"],"ClientPageRoot"]
+13:"/vorsinka/_next/static/chunks/2vxp1_1nofxfy.js"
+14:I[26360,["$2","$3","$c","$13"],"default"]
+17:I[97367,["$2","$3"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:"ViewportBoundary"
+1b:I[97367,["$2","$3"],"$1a"]
+1d:"MetadataBoundary"
+1e:I[97367,["$2","$3"],"$1d"]
+20:I[68027,["$2","$3"],"default",1]
+:HL["/vorsinka/_next/static/chunks/2h8xiepq0l5am.css","style"]
+10:X
+11:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"Component":"$14","serverProvidedParams":{"searchParams":{},"params":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params","promises":["$@15","$@16"]}}],[["$","script","script-0",{"src":"/vorsinka/_next/static/chunks/2vxp1_1nofxfy.js","async":true,"nonce":"$undefined"}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":false,"v":null}}]]
+f:[["children",{"s":"order","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
+9:[["children",{"s":"admin","h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/vorsinka/_next/static/chunks/1yotuckmcdn63.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$d","slots":{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{},"promises":["$@e"]}}]]}],"p":false,"v":null},"c":"$Qf"}]]
+0:{"P":null,"c":["","admin","order",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/vorsinka/_next/static/chunks/2h8xiepq0l5am.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/vorsinka/_next/static/chunks/3zmpfirez-1s4.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/vorsinka/_next/static/chunks/19q5jg1a0fnq0.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$4"}}]}],["$","body",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"container","style":{"minHeight":"70dvh","display":"grid","placeItems":"center","padding":24},"children":["$","div",null,{"className":"card stack","style":{"maxWidth":440,"textAlign":"center","alignItems":"center"},"children":[["$","h1",null,{"style":{"fontSize":26},"children":"Страница не найдена"}],["$","$L8",null,{"href":"/","className":"btn btn-primary","children":"На главную"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":"$L1c"}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":"$L1f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$20",[["$","link","0",{"rel":"stylesheet","href":"/vorsinka/_next/static/chunks/2h8xiepq0l5am.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"3AngNs38mOIiKkAI_MWHq"}
+10:C
+e:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+15:{}
+16:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#f6f3ee","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#111513","media":"(prefers-color-scheme: dark)"}]]
+21:I[27201,["$2","$3"],"IconMark"]
+19:null
+1f:[["$","title","0",{"children":"Ворсинка — демо выездной химчистки мягкой мебели"}],["$","meta","1",{"name":"description","content":"Демо-шаблон: выбор мебели на 3D-персонажах, расчёт стоимости, заявка с фото, статус по ссылке и кабинет владельца."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/vorsinka/icon.svg?icon.219th7w33n1ek.svg","sizes":"any","type":"image/svg+xml"}],["$","$L21","4",{}]]
